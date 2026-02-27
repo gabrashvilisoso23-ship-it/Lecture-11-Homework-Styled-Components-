@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  background: fixed;
+}
+
+.non {
+  display: flex;
+  font-size: 10px;
+}
+
+.arrowBtn {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.btn {
+  width: 146px;
+  height: 56px;
+  border-radius: 28px;
+  background-color: rgba(255, 255, 255, 1);
+  border: solid rgba(255, 255, 255, 1);
+  color: rgba(0, 0, 0, 1);
+  cursor: pointer;
+}
+
+.mor {
+  display: flex;
+  margin-left: 10px;
+  transition: 3s;
+}
+
+.loc {
+  display: flex;
+  font-size: 56px;
+  color: rgba(48, 48, 48, 1);
+  margin-left: -5px;
+}
+.con {
+  display: flex;
+  flex-direction: column;
+  margin-left: 200px;
+  margin-top: 50px;
+}
+
+.p {
+  color: rgba(48, 48, 48, 1);
+  font-size: 15px;
+}
+
+.t {
+  margin-left: 5px;
+}
